@@ -73,7 +73,7 @@ psutil==7.0.0
 ptyprocess==0.7.0
 pure_eval==0.2.3
 py-cpuinfo==9.0.0
-pyarrow==23.0.1
+pyarrow==26.0.1
 pydantic==2.11.3
 pydantic_core==2.33.1
 Pygments==2.20.0
